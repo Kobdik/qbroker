@@ -1,0 +1,9 @@
+# Dotenv files
+*.env
+*.csv
+*.exe
+*.zip
+go.mod
+arc
+cert
+vendor
